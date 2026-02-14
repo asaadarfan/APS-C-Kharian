@@ -7,8 +7,8 @@ export const homeContent = {
         ctaLink: "/vision-mission",
     },
     welcome: {
-        title: "Welcome to Springfield Academy",
-        text: "At Springfield Academy, we believe in nurturing the potential of every student. Our comprehensive curriculum, state-of-the-art facilities, and dedicated faculty ensure that your child receives the best education possible.",
+        title: "Welcome to APS&C Kharian",
+        text: "At APS&C Kharian, we believe in nurturing the potential of every student. Our comprehensive curriculum, state-of-the-art facilities, and dedicated faculty ensure that your child receives the best education possible.",
     },
     highlights: [
         {

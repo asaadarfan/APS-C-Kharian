@@ -1,7 +1,7 @@
 export const admissionsContent = {
     header: {
         title: "Admissions",
-        subtitle: "Join the Springfield family.",
+        subtitle: "Join the APS&C Kharian family.",
         image: "/images/students.jpg",
     },
     intro: "We welcome students from all backgrounds who are eager to learn and grow. Our admission process is designed to be transparent and fair.",

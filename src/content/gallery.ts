@@ -1,7 +1,7 @@
 export const galleryContent = {
     header: {
         title: "Gallery",
-        subtitle: "Glimpses of life at Springfield Academy.",
+        subtitle: "Glimpses of life at APS&C Kharian.",
         image: "/images/campus-hero.jpg",
     },
     images: [

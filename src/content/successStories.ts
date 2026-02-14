@@ -8,7 +8,7 @@ export const successStoriesContent = {
         {
             name: "Aditi Sharma",
             role: "Alumna, Class of 2018",
-            quote: "Springfield Academy gave me the confidence to pursue my dreams. The teachers were incredibly supportive.",
+            quote: "APS&C Kharian gave me the confidence to pursue my dreams. The teachers were incredibly supportive.",
             image: "/images/students.jpg", // Placeholder
         },
         {

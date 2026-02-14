@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import Container from "./Container";
 import { navigation } from "@/content/navigation";
@@ -18,9 +19,13 @@ export default function Navbar() {
                     {/* Logo */}
                     <Link href="/" className="flex-shrink-0 flex items-center">
                         {/* Placeholder for Logo Image */}
-                        <div className="w-10 h-10 bg-brand-600 rounded-lg flex items-center justify-center text-white font-bold text-xl mr-2">
-                            S
-                        </div>
+                        <Image
+                            src="/logo.png"
+                            alt="APS&C Kharian Logo"
+                            width={48}
+                            height={48}
+                            className="h-10 w-auto mr-2"
+                        />
                         <span className="font-bold text-xl md:text-2xl text-gray-800 tracking-tight">
                             {siteConfig.logoText}
                         </span>
