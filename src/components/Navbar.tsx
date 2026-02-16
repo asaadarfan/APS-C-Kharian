@@ -20,7 +20,7 @@ export default function Navbar() {
                     <Link href="/" className="flex-shrink-0 flex items-center">
                         {/* Placeholder for Logo Image */}
                         <Image
-                            src="/logo.png"
+                            src="/images/logo.png"
                             alt="APS&C Kharian Logo"
                             width={48}
                             height={48}
