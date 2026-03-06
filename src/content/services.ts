@@ -2,7 +2,7 @@ export const servicesContent = {
     header: {
         title: "Services",
         subtitle: "Facilities and support for a seamless experience.",
-        image: "/images/campus-hero.jpg",
+        image: "/images/bg1.jpg",
     },
     list: [
         {

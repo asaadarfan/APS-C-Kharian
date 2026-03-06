@@ -95,11 +95,6 @@ export default function ContactPage() {
                     </Card>
                 </div>
             </Section>
-
-            {/* Map Placeholder */}
-            <div className="h-96 bg-gray-200 w-full flex items-center justify-center text-gray-500 font-medium text-lg">
-                Google Maps Placeholder
-            </div>
         </>
     );
 }

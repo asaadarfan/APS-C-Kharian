@@ -30,7 +30,7 @@ export default function SuccessStoriesPage() {
 
             <CTA
                 title="Create Your Own Success Story"
-                text="Join our alumni network of leaders and achievers."
+                text=""
                 buttonText="Apply Today"
                 buttonLink="/admissions"
             />

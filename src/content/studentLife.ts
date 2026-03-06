@@ -2,7 +2,7 @@ export const studentLifeContent = {
     header: {
         title: "Student Life",
         subtitle: "Beyond the classroom: clubs, sports, and community.",
-        image: "/images/students.jpg",
+        image: "/images/bg1.jpg",
     },
     clubs: [
         { name: "Debate Club", description: "Hone your public speaking and critical thinking skills." },

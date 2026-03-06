@@ -2,7 +2,7 @@ export const visionMissionContent = {
     header: {
         title: "Vision & Mission",
         subtitle: "Our guiding principles and core values.",
-        image: "/images/students.jpg",
+        image: "/images/bg1.jpg",
     },
     vision: {
         title: "Our Vision",

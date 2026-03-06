@@ -2,7 +2,7 @@ export const homeContent = {
     hero: {
         headline: "Empowering Minds, Shaping Futures",
         subheadline: "Join a community dedicated to academic excellence and holistic development.",
-        image: "/images/campus-hero.jpg",
+        image: "/images/cover.jpg",
         ctaText: "Discover More",
         ctaLink: "/vision-mission",
     },

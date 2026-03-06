@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { siteConfig } from "@/content/site";
+import FloatingEmail from "@/components/FloatingEmail";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -28,6 +29,10 @@ export default function RootLayout({
           <main className="flex-grow">{children}</main>
           <Footer />
         </div>
+
+        {/* Floating Email Button */}
+        <FloatingEmail />
+        
       </body>
     </html>
   );

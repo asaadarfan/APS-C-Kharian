@@ -1,9 +1,9 @@
 export const siteConfig = {
     name: "APS&C Kharian",
-    description: "Excellence in Education since 1985. Shaping the leaders of tomorrow.",
-    address: "123 Education Lane, Knowledge City, ST 12345",
-    phone: "+1 (555) 123-4567",
-    email: "info@apsc-kharian.edu",
+    description: "Excellence in Education since 5 decades. Shaping the leaders of tomorrow.",
+    address: "Kharian Cantonment, District Gujrat, Punjab",
+    phone: "0330 4250111",
+    email: "gakhrn@gmail.com",
     social: {
         facebook: "#",
         twitter: "#",

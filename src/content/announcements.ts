@@ -2,7 +2,7 @@ export const announcementsContent = {
     header: {
         title: "Announcements",
         subtitle: "Latest news and updates from the school.",
-        image: "/images/campus-hero.jpg",
+        image: "/images/bg1.jpg",
     },
     list: [
         {
